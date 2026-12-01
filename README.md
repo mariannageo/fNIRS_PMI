@@ -143,7 +143,7 @@ fNIRS data were recorded using NIRSport 2 with Aurora software.
 - Script: `PMI_EXP_02_NFB_PREPARATION.m`
 - Computes:
   - subject-specific thresholds
-  - 3 optimal neurofeedback channels
+  - 3 optimal neurofeedback channels (stored in the rt_PMI_NFB_chans_s0X_sessionX_online.mat file)
 
 ---
 
@@ -211,8 +211,8 @@ Stored in:
 ---
 
 
-## 7. Data Availability
-https://osf.io/9wafh/overview
+## 7. Data Availability and pre-registration
+https://osf.io/6ub9j/overview, https://osf.io/9wafh/overview
 
 ## 8. Citation
 
