@@ -206,7 +206,9 @@ Stored in:
 
 - CERQ / ERQ / DERS descriptive statistics  
 - `pre_post_coordinates_stormnet.m` (STORM-Net cap displacement analysis)  
-- `ratios_6seconds_after_task_participant_run_level.m`  
+- `ratios_6seconds_after_task_participant_run_level.m`
+- `extract_betas_runwise_selection.m` (Run-specific channel selection and beta extraction for cross-run sensitivity analyses)
+- `extract_betas_averageROI_3NFBchans.m` (ROI-specific averaging of beta estimates from individualized NFB target channels for DLPFC and pre-SMA sensitivity analyses)  
 
 ---
 
